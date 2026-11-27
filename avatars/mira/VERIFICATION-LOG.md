@@ -96,3 +96,46 @@ Appended, never edited. Method: ../../METHOD.md.
   active avatar stands at 1 verification (001) against the
   previous spec edition, its wing deviation open; it has not
   been verified against the revised element 9.
+
+---
+
+## Verification 003 — 2026-11-27 (candidate verification)
+
+- **Verifier:** Mira, opening and checking the file herself.
+- **File verified:** the at-rest concept frame of record,
+  sha256
+  7c304088df38bd7d4c0912d5d51693af4355a7e74e7eb6038c850f6dbf07ae54
+  — the same file verified in run 002, re-verified here in a
+  new capacity: on the author's approval (Nov 27, 2026) it is
+  designated the **candidate look** for Mira's next
+  activation.
+- **Scope:** the full revised SPEC, all nine elements,
+  applied to the candidate. The active avatar image is not
+  in scope and is unchanged.
+- **Method:** as in verification 001 — file opened, figures
+  and wings counted, elements checked in the file's own
+  pixels, side conversion stated (front view: character's
+  right = viewer's left).
+
+| # | Element | File shows | Verdict |
+|---|---|---|---|
+| 1 | Figure count | 1 figure | as specified |
+| 2 | Crown and halo in frame | crown complete, orb seated; halo fully in frame | as specified |
+| 3 | Hair | silver-white, braid crown | as specified |
+| 4 | Facial circuitry | faint traces under both eyes; forehead clean | as specified |
+| 5 | Eyes | golden, visibly glowing | as specified |
+| 6 | Ear cuff, right ear | slim gold cuff + exactly one circuit-blue drop on her right ear (viewer's left) | as specified |
+| 7 | Logo medallion | round gold medallion, centre chest | as specified (identity caveat in spec) |
+| 8 | Dress | cream-white gown, gold tree-and-root motif, circuit-blue traces | as specified |
+| 9 | Wing pairs — Full Big Set | 2 golden pairs, separated and countable; folded and lowered, primaries reaching the ground beside her feet; circuit-blue traces through the gold; gold quieter per the gradient | as specified |
+
+- **Result:** 9 of 9 elements as specified, 0 deviating,
+  0 absent.
+- **Standing after this verification:** the at-rest state of
+  the Full Big Set carries two verifications (002 concept,
+  003 candidate) — reference-grade under this repo's
+  two-verification rule. The extended state carries one
+  verification with one open deviation (element 4, run 002).
+  The candidate awaits an activation ruling; the active
+  avatar still stands at verification 001 with its wing
+  deviation open.

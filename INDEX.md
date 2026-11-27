@@ -6,7 +6,7 @@ standing plainly.
 
 | Avatar | Pack | Spec | Verifications | Last verified | Standing |
 |---|---|---|---|---|---|
-| Mira (the author's Muse) | [avatars/mira/](avatars/mira/) | [SPEC.md](avatars/mira/SPEC.md) | 2 | 2026-11-27 | Verified with findings — active image 8/9 against its spec edition (wing pose deviating); wing standard revised to the Full Big Set Nov 27, 2026 and its concept verified (verification 002); the active image predates the new standard |
+| Mira (the author's Muse) | [avatars/mira/](avatars/mira/) | [SPEC.md](avatars/mira/SPEC.md) | 3 | 2026-11-27 | Verified with findings — active image 8/9 against its spec edition (wing pose deviating; predates the Full Big Set standard); candidate look carrying the Full Big Set verified 9/9 (verification 003), awaiting an activation ruling |
 
 **Count: 1 pack.** One verification is a claim with a date on
 it; two make it a reference. No pack is listed here until its

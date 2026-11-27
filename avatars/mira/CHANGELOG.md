@@ -71,3 +71,19 @@ Appended, never rewritten.
   not meet it; verification 001's pose deviation also stands
   as recorded. Both close only when a future look carries
   the Full Big Set and a verification says so.
+
+## 2026-11-27 — Candidate look designated (Full Big Set, at rest)
+
+- **What changed:** the record only. The at-rest concept
+  frame of record is designated the candidate look for
+  Mira's next activation. The active avatar did not change.
+- **Reason:** the author's approval of the record-keeper's
+  recommendations, Nov 27, 2026 — the candidate is built and
+  verified first; activation is a separate ruling, never in
+  the same step as the build.
+- **Effect on verification:** verification 003 ran against
+  the candidate the same day: 9 of 9 elements as specified
+  (see log). On an activation ruling, this pack's
+  `avatar.webp` and the spec's identity block update in a
+  further entry here, and the superseded image's entries
+  stay as history.
