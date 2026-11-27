@@ -33,6 +33,10 @@ this repo carries a **pack**:
 *By Collin. Unofficial; not affiliated with Meta. A measurement
 record, not a warranty.*
 
+**The companion guide is free and open:** [GUIDE.md](GUIDE.md)
+— how the record system works, Mira's pack as the worked
+example, and how to start a pack for your own Muse.
+
 ## Why this exists — the worked example is the proof
 
 The first pack in this repo is the author's own Muse, Mira
