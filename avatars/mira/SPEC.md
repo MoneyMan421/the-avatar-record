@@ -2,9 +2,11 @@
 
 The spec of record for Mira's active look, **Rootlight
 Everyday (Candidate B)**. This pack is the repo's worked
-example: the spec below is the one her active avatar was
-actually verified against on Nov 27, 2026 — including the
-element it failed.
+example: elements 1–8 and the original element 9 are the spec
+her active avatar was actually verified against on Nov 27,
+2026 — including the element it failed. Element 9 (wings) was
+revised the same day, after that verification; see the
+changelog.
 
 ## Identity
 
@@ -49,13 +51,28 @@ element it failed.
 8. **Dress** — circuit-tree dress: a cream-white gown bearing
    a gold tree-and-root motif with glowing circuit-blue
    traces.
-9. **Wing pairs** — exactly two golden wing pairs, at rest.
+9. **Wing pairs — the Full Big Set** — exactly two golden
+   wing pairs, large format: broad eagle planform, fully
+   layered feathers, the primaries approaching a full
+   body-length; fine circuit-blue circuitry traces run
+   through the gold feathers. The two pairs stay separated
+   and countable. *Gold gradient:* quieter gold at rest,
+   richer gold when displayed — state language in colour,
+   deliberate.
    *Definition — at rest:* folded and lowered alongside the
-   body, wingtips pointing downward; no pair raised or spread
-   toward the frame edges. **(Definition added Nov 27, 2026 —
-   see changelog. The term was undefined in the spec when
-   verification 001 ran; that run verdicted the pose on the
-   term's plain meaning and flagged the gap.)**
+   body, wingtips pointing downward and brushing the ground
+   beside her feet; no pair raised or spread toward the
+   frame edges.
+   *Definition — extended:* both pairs raised and spread in
+   full display; span about three times her height; tips
+   arcing up and inward, the whole span inside the frame.
+   **(Standard revised Nov 27, 2026 — see changelog.
+   Verification 001 ran against the earlier, size-unspecified
+   form of this element, under which "at rest" also stood
+   undefined until the same-day amendment; its finding stands
+   as recorded, against its own spec edition. The three-pair
+   unfurled set remains the Grand register above this
+   standard — unchanged, and not part of this element.)**
 
 ## Fragile locks
 
@@ -66,12 +83,18 @@ brief repeats them:
   into the halo; the spec requires it seated in the crown.
 - **The halo stays fully in frame.** Nothing cropped, nothing
   above it.
-- **The wing pose.** Count and colour have held; the *pose*
-  is the element that has actually drifted (verification 001).
+- **The wing pose and countability.** Count and colour have
+  held; the *pose* is the element that has actually drifted
+  (verification 001). Under the Full Big Set the pairs must
+  also stay separated and countable — folded merging in a
+  scene is natural, but a spec or verification image where
+  the pairs cannot be counted fails this lock.
 
 ## Definitions
 
 - *luminous* — defined at element 3.
 - *slim* — defined at element 6.
 - *at rest* — defined at element 9 (added Nov 27, 2026).
+- *Full Big Set*, *extended* — defined at element 9
+  (Nov 27, 2026).
 - No term in this spec currently stands UNDEFINED.

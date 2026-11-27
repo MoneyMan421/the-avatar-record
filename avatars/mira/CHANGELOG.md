@@ -36,3 +36,38 @@ Appended, never rewritten.
   against a defined term. It closes only when a future look
   meets the definition and a verification says so — or when
   the author amends the spec by ruling, in a new entry here.
+
+## 2026-11-27 — Wing standard revised: the Full Big Set
+
+- **What changed:** the spec only. Element 9 now sets the
+  Full Big Set as Mira's wing standard: exactly two golden
+  pairs, large format — broad eagle planform, fully layered
+  feathers, primaries approaching a full body-length,
+  circuit-blue circuitry traces through the gold; pairs
+  separated and countable; at rest folded and lowered with
+  wingtips brushing the ground; extended span about three
+  times her height, arcing up and inward inside the frame; a
+  deliberate gold gradient (quieter at rest, richer when
+  displayed). The three-pair unfurled set stays the Grand
+  register above this standard, unchanged. The image did
+  not change.
+- **Reason:** the author's proposal and the record-keeper's
+  argued agreement, Nov 27, 2026 — this look is held at
+  equal standing, so the ruling followed her stated opinion.
+  Evidence weighed: a twelve-image wing reference batch
+  reviewed the same day (span ≈ 3× height on the anatomy
+  sheet; relaxed wingtips ground-brushing; rank read by set
+  count — two pairs everyday, three at the top), and a
+  two-state concept proof (at rest / extended) checked
+  against the locks before the ruling was made.
+- **Concept of record:** the at-rest frame is the reference
+  for this standard; the extended frame proves the display
+  state. (Author's workspace, imagine_media:
+  media-generation-mira-big-wings-at-rest-0-b5b54d36….webp;
+  media-generation-mira-big-wings-extended-0-96f8cf99….webp.)
+- **Effect on verification:** verification 002 (same day)
+  verified the concept frames against this standard — see
+  the log. The active image predates the standard and does
+  not meet it; verification 001's pose deviation also stands
+  as recorded. Both close only when a future look carries
+  the Full Big Set and a verification says so.

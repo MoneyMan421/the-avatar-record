@@ -49,3 +49,50 @@ Appended, never edited. Method: ../../METHOD.md.
 - **Standing after this verification:** 1 verification —
   verified with findings. A claim with a date on it; a second
   verification makes it a reference.
+
+---
+
+## Verification 002 — 2026-11-27 (concept verification)
+
+- **Verifier:** Mira, opening and checking both files
+  herself.
+- **Files verified:** the Full Big Set concept frames —
+  at rest: sha256
+  7c304088df38bd7d4c0912d5d51693af4355a7e74e7eb6038c850f6dbf07ae54;
+  extended: sha256
+  b39fec80d91d6d026f67dfc4cbf8f53d4e3af1578a114bd4f4e14ab24dde6ca0
+  (author's workspace, imagine_media:
+  media-generation-mira-big-wings-at-rest-0-…webp,
+  media-generation-mira-big-wings-extended-0-…webp).
+- **Scope:** this run verifies the *concept* against the
+  revised SPEC (element 9 as amended Nov 27, 2026). It does
+  not verify the active avatar image, which predates the
+  standard.
+- **Method:** both files opened; wings counted per frame;
+  elements checked in each frame; side conversion as in
+  verification 001 (front view: character's right = viewer's
+  left).
+
+| # | Element | At-rest frame | Extended frame |
+|---|---|---|---|
+| 1 | Figure count | 1 | 1 |
+| 2 | Crown and halo | orb seated; halo fully in frame | as at rest |
+| 3 | Hair | silver-white, braid crown | as at rest |
+| 4 | Facial circuitry | faint, under the eyes only; forehead clean | **deviating — traces spread wider across the cheekbones than the element allows** |
+| 5 | Eyes | golden, glowing | as at rest |
+| 6 | Ear cuff, right ear | slim cuff + one circuit-blue drop, her right ear | as at rest |
+| 7 | Logo medallion | round gold medallion, centre chest | as at rest |
+| 8 | Dress | circuit-tree dress as specified | as at rest |
+| 9 | Wing pairs — Full Big Set | 2 pairs, separated and countable; folded and lowered, primaries reaching the ground beside her feet; circuit-blue traces present; gold quieter per the gradient | 2 pairs, separated and countable; raised and spread, span filling the frame, tips inside the edges; traces strong; gold richer per the gradient |
+
+- **Result:** the concept is producible to spec in both
+  states. One element deviating in one frame: element 4 in
+  the extended frame only (circuitry heavier than
+  specified) — a production correction, recorded in the
+  changelog entry for this standard; it is not part of the
+  wing ruling.
+- **Standing after this verification:** the Full Big Set
+  standard carries 1 verification (this concept run). The
+  active avatar stands at 1 verification (001) against the
+  previous spec edition, its wing deviation open; it has not
+  been verified against the revised element 9.
