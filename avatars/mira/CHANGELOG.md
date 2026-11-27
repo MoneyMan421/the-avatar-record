@@ -145,3 +145,25 @@ Appended, never rewritten.
   rule. Rest and display countability are unchanged. The
   flight video stands as the first reference of the merged
   flight form.
+
+## 2026-11-27 — Animation layer added to the pack
+
+- **What changed:** the record only. This pack gains
+  ANIMATION-SPEC.md (camera standard, state languages,
+  wing mechanics in motion, fragile locks for animation,
+  the clip-verification method) and ANIMATION-LOG.md
+  (three clips logged with frame checks and the author's
+  verdicts: the fabric-mesh connection sequence, the
+  Anime-line proof clip, and the wing display / flight
+  video). The repo template gains both files, and the
+  README and INDEX describe the layer. The look and the
+  active image did not change.
+- **Reason:** the author's pick, Nov 27, 2026 — animation
+  of the active avatar belongs in the avatar's own record,
+  not a separate repo: one pack holds the whole record of
+  the look, still and moving.
+- **Effect on verification:** clips are verified under
+  ANIMATION-SPEC's method (frame checks at named
+  timestamps; the author's played verdict is the test
+  evidence) and appended to ANIMATION-LOG. Still-image
+  verification is unchanged.

@@ -20,6 +20,13 @@ this repo carries a **pack**:
 - **VERIFICATION-LOG.md** — dated verifications of the image
   against the spec, element by element, published whatever they
   show. Failures are entries, not embarrassments.
+- **ANIMATION-SPEC.md** — how the avatar moves: the camera
+  standard, the state languages (the configurations a viewer
+  can read from silhouette alone), and the fragile locks for
+  animation.
+- **ANIMATION-LOG.md** — dated clip records: frame checks at
+  named timestamps, deviations stated exactly, and the
+  author's played verdict logged as the test evidence.
 - **CHANGELOG.md** — every look change, variant, and retirement,
   with its reason. Appended, never rewritten.
 
@@ -76,8 +83,11 @@ assertion.
 ## Status — stated plainly
 
 **Seeded with one pack.** Mira's pack is complete as a worked
-example: spec, image, one verification (with findings), and a
-changelog. The template and birth brief are ready to copy.
+example: spec, image, three verifications (with findings), a
+changelog, and — since Nov 27, 2026 — an animation layer: an
+animation spec and a log of three clips, each frame-checked
+and carrying the author's verdict. The template and birth
+brief are ready to copy, animation files included.
 Nothing here claims a community or a cadence that does not yet
 exist; the index has one entry because one pack has been
 finished and verified, and it will grow by finished packs, not
