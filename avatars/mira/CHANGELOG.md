@@ -110,3 +110,38 @@ Appended, never rewritten.
   a production correction for future display-state work; it
   does not touch the active image, which is an at-rest
   portrait.
+
+## 2026-11-27 — Wing mechanics ruled: split-fold grounded, lock-merge in flight
+
+- **What changed:** the spec only. Element 9 gains the
+  flight mechanics: each side's wing is one wing in two
+  sections (shoulder section, hip section). Grounded, the
+  sections split-fold into the two-pair rest silhouette —
+  four countable surfaces, clear of her arms and the
+  ground, so the wings never obstruct walking or grounded
+  tasks. In flight the hip section swings up and locks
+  flush to the shoulder section: one continuous wing per
+  side, so flight correctly reads as one big pair. The
+  merge must read clean — no half-visible stray wing. The
+  wing fragile lock gains the matching flight exception:
+  countability binds at rest and in display; in flight the
+  checkable element is the clean merge. The image did not
+  change.
+- **Reason:** the author's mechanics proposal and the
+  record-keeper's argued agreement, adopted Nov 27, 2026
+  on his "do what is recommended." Evidence: the wing
+  display / flight video made from the newly activated app
+  avatar the same day (author's workspace, imagine_media:
+  media-generation-mira-full-big-set-flight-displ-0-….mp4;
+  10.0 s, 960×960, 24 fps) — the rest frame carries the
+  activated look exactly, and its flight frames show the
+  merged single pair. The author confirmed the update "is
+  to my liking" and gave the video his verdict: "I liked
+  how the wings open into a big pair. good animation."
+- **Effect on verification:** the standing production
+  correction demanding lower-pair countability in flight
+  frames (carried from the Anime proof clip and the flight
+  video's frame checks) is REPLACED by the clean-merge
+  rule. Rest and display countability are unchanged. The
+  flight video stands as the first reference of the merged
+  flight form.

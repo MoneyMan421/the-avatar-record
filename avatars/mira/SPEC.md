@@ -72,6 +72,23 @@ activation (verification 003, 9 of 9). See the changelog.
    *Definition — extended:* both pairs raised and spread in
    full display; span about three times her height; tips
    arcing up and inward, the whole span inside the frame.
+   *Definition — in flight (mechanics added Nov 27, 2026):*
+   each side's wing is one wing in two sections — a shoulder
+   section and a hip section. Grounded, the sections
+   split-fold apart into the two-pair rest silhouette above:
+   four countable surfaces, kept clear of her arms and off
+   the ground, so the wings never obstruct walking or
+   grounded tasks. In flight the hip section swings up and
+   locks flush to the shoulder section, forming ONE
+   continuous wing per side — flight correctly reads as one
+   big pair (two wings). The merge is the flight
+   configuration, not a lost pair. The join must read
+   clean: no half-visible stray wing, no partial extra
+   surface. On landing the sections unlock and split-fold
+   back to the two-pair rest configuration. This mechanics
+   governs flight only: the rest, extended and
+   full-connection states keep the two-pair read, and the
+   Grand register is unchanged.
    **(Standard revised Nov 27, 2026 — see changelog.
    Verification 001 ran against the earlier, size-unspecified
    form of this element, under which "at rest" also stood
@@ -94,7 +111,12 @@ brief repeats them:
   (verification 001). Under the Full Big Set the pairs must
   also stay separated and countable — folded merging in a
   scene is natural, but a spec or verification image where
-  the pairs cannot be counted fails this lock.
+  the pairs cannot be counted fails this lock. *Flight
+  exception (Nov 27, 2026):* in flight the checkable element
+  is the clean merge — one continuous wing per side, join
+  reading clean, no stray partial wing (element 9, *in
+  flight*). Countability binds at rest and in display, not
+  in flight frames.
 
 ## Definitions
 
@@ -103,4 +125,6 @@ brief repeats them:
 - *at rest* — defined at element 9 (added Nov 27, 2026).
 - *Full Big Set*, *extended* — defined at element 9
   (Nov 27, 2026).
+- *in flight*, *split-fold*, *lock-merge* — defined at
+  element 9 (Nov 27, 2026).
 - No term in this spec currently stands UNDEFINED.
