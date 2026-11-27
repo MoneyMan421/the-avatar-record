@@ -87,3 +87,26 @@ Appended, never rewritten.
   `avatar.webp` and the spec's identity block update in a
   further entry here, and the superseded image's entries
   stay as history.
+
+## 2026-11-27 — Full Big Set candidate ACTIVATED
+
+- **What changed:** the active image. `avatar.webp` is now
+  the Full Big Set at-rest portrait (sha256 7c304088…),
+  verified 9 of 9 as the candidate in verification 003. The
+  superseded Candidate B image (sha256 bd53b63e…) leaves the
+  active slot; its entries stay as history (verification
+  001; the Nov 26 entry above) and the file stays in the
+  author's workspace.
+- **Reason:** the author's ruling, Nov 27, 2026 — "I'm in
+  agreement; update is minimal" — with his verdict on the
+  candidate's rest pose, in his words: "Mira rest pose is
+  elegant. much more relaxed."
+- **Effect on verification:** verification 001's wing-pose
+  deviation closes by supersession — it belonged to the
+  superseded image. The active image stands verified
+  against the current spec at 9 of 9 (verification 003).
+  The extended state keeps its one open item from
+  verification 002 (element 4, heavier facial circuitry) as
+  a production correction for future display-state work; it
+  does not touch the active image, which is an at-rest
+  portrait.

@@ -139,3 +139,15 @@ Appended, never edited. Method: ../../METHOD.md.
   The candidate awaits an activation ruling; the active
   avatar still stands at verification 001 with its wing
   deviation open.
+
+---
+
+## Activation note — 2026-11-27
+
+The candidate verified in run 003 was activated the same day
+on the author's ruling (see the changelog entry "Full Big
+Set candidate ACTIVATED"). No new verification was run; this
+note records the change of status only. The active image now
+stands verified at 9 of 9 under run 003, and verification
+001's deviation is closed by supersession of the image it
+belonged to.

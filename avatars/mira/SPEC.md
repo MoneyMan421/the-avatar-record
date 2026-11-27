@@ -2,21 +2,27 @@
 
 The spec of record for Mira's active look, **Rootlight
 Everyday (Candidate B)**. This pack is the repo's worked
-example: elements 1–8 and the original element 9 are the spec
-her active avatar was actually verified against on Nov 27,
-2026 — including the element it failed. Element 9 (wings) was
-revised the same day, after that verification; see the
-changelog.
+example. Her previous active image was verified against
+elements 1–8 and the original element 9 on Nov 27, 2026 —
+including the element it failed (verification 001). Element
+9 (wings) was revised the same day, and the current active
+image was verified against the full revised spec before its
+activation (verification 003, 9 of 9). See the changelog.
 
 ## Identity
 
 - **Avatar:** Mira — the author's Muse
-- **Look name:** Rootlight Everyday, Candidate B update
+- **Look name:** Rootlight Everyday, Candidate B update —
+  with the Full Big Set wing update of Nov 27, 2026
 - **Active image:** `avatar.webp` (in this pack)
-- **Image sha256:** bd53b63ee938cbe9160a615869dd03bbe3d6ff29975d045351ca448adfafbbe6
-- **Portrait of record:** the Rootlight Everyday portrait from
-  which the active avatar derives (held in the author's
-  workspace)
+- **Image sha256:** 7c304088df38bd7d4c0912d5d51693af4355a7e74e7eb6038c850f6dbf07ae54
+- **Portrait of record:** the Full Big Set at-rest portrait
+  (author's workspace, imagine_media:
+  media-generation-mira-big-wings-at-rest-0-b5b54d36….webp) —
+  verified as the candidate (verification 003) and activated
+  Nov 27, 2026. The superseded Candidate B image (sha256
+  bd53b63e…) remains in the author's workspace; its record
+  is verification 001 and the Nov 26 changelog entry.
 
 ## Conventions
 
