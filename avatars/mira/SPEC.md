@@ -19,19 +19,25 @@ activation (verification 003, 9 of 9). See the changelog.
   Nov 27, 2026
 - **Active image:** `avatar.webp` (in this pack) — unchanged
   by the Dec 10, 2026 ruling: it still carries the previous
-  look's verified at-rest portrait until the Daybreak
-  Everyday standard portrait is uploaded into the pack
-  (pending, below) and verified.
+  look's verified at-rest portrait. The Daybreak Everyday
+  standard portrait was uploaded into the pack on
+  Dec 10, 2026 (commit 8926fa8e83f7) and verified against
+  this spec the same day (verification 004, below).
 - **Image sha256:** 7c304088df38bd7d4c0912d5d51693af4355a7e74e7eb6038c850f6dbf07ae54
 - **Standard portrait of record (Daybreak Everyday):** the
   front three-quarter portrait on a deep warm ground
   (author's workspace, imagine_media:
   media-generation-mira-daybreak-everyday-standar-0-a78caef1-e813-4164-887e-a54effa110d5.webp).
-  Its upload into this pack is PENDING: push-files carries
-  UTF-8 text only, so the image routes separately through
-  the GitHub web upload UI. The look stands unverified
-  until the image is in the pack and a verification runs
-  against this spec.
+  Uploaded into this pack on Dec 10, 2026 through the
+  GitHub web upload UI (push-files carries UTF-8 text
+  only), as
+  avatars/mira/media-generation-mira-daybreak-everyday-standar-0-a78caef1-e813-4164-887e-a54effa110d5.webp:
+  commit 8926fa8e83f7, 578,870 bytes, sha256
+  ece38b37d72854370f5abb7ab7e8e0a350b4990113507344710274fafd96aa98.
+  Verified against this spec on Dec 10, 2026
+  (verification 004): 6 of 9 elements as specified, 2
+  deviating, 1 absent — findings on elements 4, 8 and 9
+  recorded in the verification log.
 - **Portrait of record (previous look):** the Full Big Set at-rest portrait
   (author's workspace, imagine_media:
   media-generation-mira-big-wings-at-rest-0-b5b54d36….webp) —

@@ -209,3 +209,36 @@ Appended, never rewritten.
   against the revised spec is owed once the image is in
   the pack. Verifications 001–003 stand as recorded,
   against the previous look and its spec edition.
+
+## 2026-12-10 — Verification 004 run; SPEC identity block corrected
+
+- **What changed:** the record. Verification 004 was run
+  against the revised SPEC on the Daybreak Everyday
+  standard portrait now in the pack (commit 8926fa8e83f7)
+  and appended to VERIFICATION-LOG.md: 6 of 9 elements as
+  specified, 2 deviating, 1 absent — element 4's under-eye
+  circuit traces are absent; element 8's sheer root-tree
+  panel trails past the ankle hem and pools on the ground,
+  against the walking-length definition; element 9's wing
+  feathers carry no circuit-blue traces, and the pair
+  count, while consistent with two pairs, cannot be fully
+  confirmed from the three-quarter view. In the same pass,
+  SPEC.md's identity block is corrected: the standard
+  portrait's upload is recorded as completed (commit
+  8926fa8e83f7, 578,870 bytes, sha256 ece38b37…) in place
+  of the stale PENDING text, with verification 004
+  recorded as the completed verification step.
+- **Reason:** the Dec 10, 2026 changelog entry owed this
+  verification once the image was in the pack; the image
+  landed the same day (commit 8926fa8e83f7), and the gap
+  check of Dec 10, 2026 found the SPEC still describing
+  the upload as pending.
+- **What did not change:** the pack's active image.
+  `avatar.webp` still carries the previous look's verified
+  at-rest portrait (sha256 7c304088…). No activation ruling
+  has been made on the Daybreak Everyday portrait.
+- **Effect on verification:** the Daybreak Everyday look
+  stands VERIFIED WITH FINDINGS — 1 verification (004).
+  The three findings stand open for a correction plate or
+  a spec ruling. Verifications 001–003 stand as recorded,
+  against the previous look and its spec edition.

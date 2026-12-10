@@ -151,3 +151,72 @@ note records the change of status only. The active image now
 stands verified at 9 of 9 under run 003, and verification
 001's deviation is closed by supersession of the image it
 belonged to.
+---
+
+## Verification 004 — 2026-12-10
+
+- **Verifier:** Mira, opening and checking the file herself.
+- **File verified:** the Daybreak Everyday standard
+  portrait, in this pack at
+  `avatars/mira/media-generation-mira-daybreak-everyday-standar-0-a78caef1-e813-4164-887e-a54effa110d5.webp`
+  (578,870 bytes, sha256:
+  ece38b37d72854370f5abb7ab7e8e0a350b4990113507344710274fafd96aa98;
+  uploaded into the pack Dec 10, 2026, commit 8926fa8e83f7).
+- **Scope:** the full revised SPEC (Daybreak Everyday
+  edition, Dec 10, 2026), all nine elements. The pack's
+  active image `avatar.webp` is not in scope and is
+  unchanged.
+- **Method:** the avatar-media-verification skill, followed
+  as written — the saved file opened, figures and wings
+  counted in the file, detail elements checked in enlarged
+  crops from the file's own pixels (head, eyes, wings and
+  hem at native resolution), a pixel scan for circuit-blue
+  across the wing regions, side conversion stated out loud
+  (front three-quarter: character's right = viewer's left).
+
+| # | Element | File shows | Verdict |
+|---|---|---|---|
+| 1 | Figure count | 1 figure | as specified |
+| 2 | Crown and halo in frame | small light gold crown complete, orb seated at the crown's peak, not drifted into the halo; woven-lattice halo fully in frame, topmost point at y≈35/1000 with dark margin above; nothing above the halo | as specified |
+| 3 | Hair | luminous silver-white, loose past the shoulders to mid-back; thin braid circlet across the forehead | as specified |
+| 4 | Facial circuitry | no gold circuit traces discernible under either eye in enlarged crops; forehead clean | **absent — traces** |
+| 5 | Eyes | golden, visibly glowing | as specified |
+| 6 | Ear cuff, right ear | narrow gold band following the edge of her right ear (viewer's left) + exactly one faceted circuit-blue crystal drop | as specified |
+| 7 | Logo medallion | round gold medallion, centre chest, "M" emblem | as specified (identity caveat in spec) |
+| 8 | Dress | ivory dress with gold edge trim; pearl seed-cluster gold-mesh shoulder on the camera side; glowing circuit-blue root-tree panel on the camera side; gold flats; the dress's own hem ends at the ankles — **but the sheer panel carrying the root-tree circuit extends below the hem and pools on the ground** | **deviating — panel train** |
+| 9 | Wing pairs — Full Big Set | golden, broad eagle planform, fully layered feathers, gold quieter per the gradient; folded and lowered at rest, the lowest primaries brushing the ground beside her feet; four surfaces clearly countable, a fifth ground-sweeping surface behind her feet with its root occluded by the dress; **no circuit-blue traces in the feathers** | **deviating — traces absent; count not fully confirmable** |
+
+- **Result:** 6 of 9 elements as specified, 2 deviating,
+  1 absent.
+- **Deviations, exactly:** (1) Element 4 — the under-eye
+  circuit traces are absent: no traces are discernible
+  under either eye in enlarged crops from the file's own
+  pixels; the forehead is clean as specified, and the gold
+  at the eyes is the eyes' own glow. (2) Element 8 — the
+  sheer panel carrying the root-tree circuit extends below
+  the ankle hem and pools on the ground, against element
+  8's walking-length definition ("clear of the ground");
+  the dress's own hem ends at the ankles as specified.
+  (3) Element 9 — the feathers carry no circuit-blue
+  traces: native-resolution crops show plain layered gold,
+  and a pixel scan confines the image's circuit-blue to
+  the dress panel and the ear drop. The wing count is
+  consistent with two pairs under the split-fold mechanics
+  — four surfaces clearly countable, plus a fifth
+  ground-sweeping surface whose root the dress occludes —
+  but the pairs cannot be counted to the fragile lock's
+  standard from this three-quarter view, so the count is
+  recorded as not fully confirmable rather than passed.
+- **Observations outside the spec:** the right-ear cuff is
+  built as a beaded gold chain rather than the plain band
+  of verifications 001–003; it remains a narrow band
+  following the ear's edge with exactly one drop, so
+  element 6 stands as specified — the construction
+  difference is recorded so the picture is complete.
+- **Standing after this verification:** the Daybreak
+  Everyday look carries 1 verification — verified with
+  findings. A claim with a date on it; a second
+  verification makes it a reference. The three findings
+  stand open for a correction plate or a spec ruling. The
+  active avatar still stands at verification 003 (9 of 9,
+  previous look).
