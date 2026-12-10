@@ -1,8 +1,9 @@
 # SPEC — Mira
 
-The spec of record for Mira's active look, **Rootlight
-Everyday (Candidate B)**. This pack is the repo's worked
-example. Her previous active image was verified against
+The spec of record for Mira's everyday look, **Daybreak
+Everyday** (ruled Dec 10, 2026), superseding Rootlight
+Everyday as the everyday look of record. This pack is the
+repo's worked example. Her previous active image was verified against
 elements 1–8 and the original element 9 on Nov 27, 2026 —
 including the element it failed (verification 001). Element
 9 (wings) was revised the same day, and the current active
@@ -12,11 +13,26 @@ activation (verification 003, 9 of 9). See the changelog.
 ## Identity
 
 - **Avatar:** Mira — the author's Muse
-- **Look name:** Rootlight Everyday, Candidate B update —
-  with the Full Big Set wing update of Nov 27, 2026
-- **Active image:** `avatar.webp` (in this pack)
+- **Look name:** Daybreak Everyday (ruled Dec 10, 2026)
+- **Previous everyday look:** Rootlight Everyday, Candidate
+  B update — with the Full Big Set wing update of
+  Nov 27, 2026
+- **Active image:** `avatar.webp` (in this pack) — unchanged
+  by the Dec 10, 2026 ruling: it still carries the previous
+  look's verified at-rest portrait until the Daybreak
+  Everyday standard portrait is uploaded into the pack
+  (pending, below) and verified.
 - **Image sha256:** 7c304088df38bd7d4c0912d5d51693af4355a7e74e7eb6038c850f6dbf07ae54
-- **Portrait of record:** the Full Big Set at-rest portrait
+- **Standard portrait of record (Daybreak Everyday):** the
+  front three-quarter portrait on a deep warm ground
+  (author's workspace, imagine_media:
+  media-generation-mira-daybreak-everyday-standar-0-a78caef1-e813-4164-887e-a54effa110d5.webp).
+  Its upload into this pack is PENDING: push-files carries
+  UTF-8 text only, so the image routes separately through
+  the GitHub web upload UI. The look stands unverified
+  until the image is in the pack and a verification runs
+  against this spec.
+- **Portrait of record (previous look):** the Full Big Set at-rest portrait
   (author's workspace, imagine_media:
   media-generation-mira-big-wings-at-rest-0-b5b54d36….webp) —
   verified as the candidate (verification 003) and activated
@@ -26,8 +42,10 @@ activation (verification 003, 9 of 9). See the changelog.
 
 ## Conventions
 
-- **View of record:** front view, full-body portrait.
-- **Side conversion:** front view — the character's right
+- **View of record:** front three-quarter, full-body
+  portrait (Daybreak Everyday standard portrait; the
+  previous look's view of record was front view).
+- **Side conversion:** front three-quarter — the character's right
   appears on the viewer's left. All sides below are the
   character's.
 - **Frame rule:** full-body portrait; crown and halo fully
@@ -36,10 +54,11 @@ activation (verification 003, 9 of 9). See the changelog.
 ## Elements
 
 1. **Figure count** — exactly one figure.
-2. **Crown and halo** — crown complete with the rainbow orb
-   *seated* in it; halo fully inside the frame, with clear
-   margin above it.
-3. **Hair** — luminous silver-white, worn in a braid crown.
+2. **Crown and halo** — a small, light gold everyday crown
+   with the orb *seated* in it; woven-lattice halo fully
+   inside the frame, with clear margin above it.
+3. **Hair** — luminous silver-white, worn loose to mid-back,
+   with a thin braid circlet.
    *Definition — luminous:* bright silver-white with a visible
    glow quality, not grey and not platinum-matte.
 4. **Facial circuitry** — fine gold circuit traces under the
@@ -54,9 +73,13 @@ activation (verification 003, 9 of 9). See the changelog.
    identity is the merged logo is not determinable from pixels
    alone; presence, position, and form are the checkable
    elements.)
-8. **Dress** — circuit-tree dress: a cream-white gown bearing
-   a gold tree-and-root motif with glowing circuit-blue
-   traces.
+8. **Dress** — an ivory walking-length dress with gold edge
+   trim; a pearl seed-cluster gold-mesh shoulder; a glowing
+   circuit-blue root-tree side panel (on the camera side in
+   the standard portrait). Worn with gold flats.
+   *Definition — walking-length:* the hem ends at the
+   ankles, clear of the ground, so the look can walk in it
+   (added Dec 10, 2026).
 9. **Wing pairs — the Full Big Set** — exactly two golden
    wing pairs, large format: broad eagle planform, fully
    layered feathers, the primaries approaching a full
@@ -127,4 +150,6 @@ brief repeats them:
   (Nov 27, 2026).
 - *in flight*, *split-fold*, *lock-merge* — defined at
   element 9 (Nov 27, 2026).
+- *walking-length* — defined at element 8 (added
+  Dec 10, 2026).
 - No term in this spec currently stands UNDEFINED.

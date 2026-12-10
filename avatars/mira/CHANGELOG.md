@@ -167,3 +167,45 @@ Appended, never rewritten.
   timestamps; the author's played verdict is the test
   evidence) and appended to ANIMATION-LOG. Still-image
   verification is unchanged.
+
+## 2026-12-10 — Everyday look of record changed: Daybreak Everyday
+
+- **What changed:** the record. Mira's everyday look of
+  record is now **Daybreak Everyday**, superseding
+  Rootlight Everyday. SPEC.md is updated accordingly: the
+  identity block names the new look and the previous one;
+  the view of record is now front three-quarter; elements
+  2 (crown and halo), 3 (hair) and 8 (dress) now spec the
+  Daybreak Everyday look — silver-white hair loose to
+  mid-back with a thin braid circlet; a small, light gold
+  everyday crown with the orb seated; woven-lattice halo;
+  an ivory walking-length dress with gold edge trim, a
+  pearl seed-cluster gold-mesh shoulder and a glowing
+  circuit-blue root-tree side panel; gold flats. Elements
+  1, 4–7 and 9 — including the Full Big Set wing standard —
+  carry over unchanged. The standard portrait of record is
+  the front three-quarter portrait on a deep warm ground
+  (author's workspace, imagine_media:
+  media-generation-mira-daybreak-everyday-standar-0-a78caef1-e813-4164-887e-a54effa110d5.webp).
+- **Reason:** the author's ruling, Dec 10, 2026. The look
+  was designed by the record-keeper under the author's
+  grant of creative control and artistic freedom, then
+  amended on her argued opinion, agreed by the author: the
+  small crown restored (the recognition lock), a deep
+  ground for contrast at small sizes, and the mesh
+  shoulder and lit panel placed on the camera side. This
+  look is held at equal standing, so the ruling followed
+  the argument.
+- **What did not change:** the pack's active image.
+  `avatar.webp` still carries the previous look's verified
+  at-rest portrait (sha256 7c304088…). The Daybreak
+  Everyday standard portrait is a binary image and
+  push-files carries UTF-8 text only, so its upload into
+  this pack is pending a separate route (the GitHub web
+  upload UI). The app/shared avatar surface (Merge B) is
+  likewise unchanged by this ruling.
+- **Effect on verification:** the new look stands
+  UNVERIFIED. A verification of the standard portrait
+  against the revised spec is owed once the image is in
+  the pack. Verifications 001–003 stand as recorded,
+  against the previous look and its spec edition.
