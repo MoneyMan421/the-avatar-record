@@ -242,3 +242,39 @@ Appended, never rewritten.
   The three findings stand open for a correction plate or
   a spec ruling. Verifications 001–003 stand as recorded,
   against the previous look and its spec edition.
+
+## 2026-12-10 — Corrected plate passed: standard portrait superseded; Verification 005
+
+- **What:** the corrected Daybreak Everyday plate
+  (media-generation-daybreak-everyday-correction-p-0-ab7b26c9-f596-4b12-8f87-d7d42435385e.webp,
+  537,624 bytes, sha256 92ada129…) was uploaded into the
+  pack (commit 263e9b190c767b56b6691b6a7e218b8aab461423)
+  and passed by Biggs on Dec 10, 2026 as the standard
+  portrait of record, superseding the first Daybreak
+  plate (commit 8926fa8e83f7). Verification 005 was run
+  the same day: 9 of 9 elements as specified under the
+  amended spec. In the same pass, SPEC.md element 4 is
+  amended to the clean face (no facial circuit traces),
+  element 9 gains the portrait note recording the removal
+  of the ground-sweeping wing sections on Biggs's ruling,
+  and the identity block names the corrected plate as
+  the standard portrait of record.
+- **Reason:** verification 004's three findings stood
+  open for a correction plate or a spec ruling; both were
+  made — the plate for the wing traces and the panel hem,
+  the amendment for the face — and Biggs passed the
+  resulting plate, with the leg-level wing sections
+  removed on his further ruling.
+- **What did not change:** the pack's active image.
+  `avatar.webp` still carries the previous look's verified
+  at-rest portrait (sha256 7c304088…). No activation ruling
+  has been made on the Daybreak Everyday portrait. The
+  Full Big Set's general at-rest definition (element 9)
+  stands; the knee-height lower primaries are this
+  portrait's ruled form, recorded in its portrait note.
+- **Effect on verification:** the Daybreak Everyday look
+  stands REFERENCE-GRADE — 2 verifications (004 with
+  findings, 005 at 9 of 9 under the amended spec), its
+  findings closed. Verifications 001–003 stand as
+  recorded, against the previous look and its spec
+  edition.

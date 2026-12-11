@@ -22,22 +22,31 @@ activation (verification 003, 9 of 9). See the changelog.
   look's verified at-rest portrait. The Daybreak Everyday
   standard portrait was uploaded into the pack on
   Dec 10, 2026 (commit 8926fa8e83f7) and verified against
-  this spec the same day (verification 004, below).
+  this spec the same day (verification 004, below). The
+  corrected plate was passed by Biggs later on Dec 10, 2026
+  and supersedes it as the standard portrait of record
+  (verification 005).
 - **Image sha256:** 7c304088df38bd7d4c0912d5d51693af4355a7e74e7eb6038c850f6dbf07ae54
 - **Standard portrait of record (Daybreak Everyday):** the
-  front three-quarter portrait on a deep warm ground
-  (author's workspace, imagine_media:
-  media-generation-mira-daybreak-everyday-standar-0-a78caef1-e813-4164-887e-a54effa110d5.webp).
+  corrected plate — the front three-quarter portrait on a
+  deep warm ground (author's workspace, imagine_media:
+  media-generation-daybreak-everyday-correction-p-0-ab7b26c9-f596-4b12-8f87-d7d42435385e.webp).
   Uploaded into this pack on Dec 10, 2026 through the
   GitHub web upload UI (push-files carries UTF-8 text
   only), as
-  avatars/mira/media-generation-mira-daybreak-everyday-standar-0-a78caef1-e813-4164-887e-a54effa110d5.webp:
-  commit 8926fa8e83f7, 578,870 bytes, sha256
-  ece38b37d72854370f5abb7ab7e8e0a350b4990113507344710274fafd96aa98.
-  Verified against this spec on Dec 10, 2026
-  (verification 004): 6 of 9 elements as specified, 2
-  deviating, 1 absent — findings on elements 4, 8 and 9
-  recorded in the verification log.
+  avatars/mira/media-generation-daybreak-everyday-correction-p-0-ab7b26c9-f596-4b12-8f87-d7d42435385e.webp:
+  commit 263e9b190c767b56b6691b6a7e218b8aab461423,
+  537,624 bytes, sha256
+  92ada1296ef779e08cd29ed46d2e8a6b308d3f54a5a5f76f3af558fa8b8fe49a.
+  Passed by Biggs on Dec 10, 2026 and verified against
+  this spec the same day (verification 005): 9 of 9
+  elements as specified under the amended spec.
+  The first Daybreak plate
+  (media-generation-mira-daybreak-everyday-standar-0-a78caef1-e813-4164-887e-a54effa110d5.webp,
+  commit 8926fa8e83f7, 578,870 bytes, sha256 ece38b37…)
+  stands in the pack as the superseded first plate —
+  verification 004: 6 of 9, findings on elements 4, 8
+  and 9, closed by the amendment and this plate.
 - **Portrait of record (previous look):** the Full Big Set at-rest portrait
   (author's workspace, imagine_media:
   media-generation-mira-big-wings-at-rest-0-b5b54d36….webp) —
@@ -67,8 +76,13 @@ activation (verification 003, 9 of 9). See the changelog.
    with a thin braid circlet.
    *Definition — luminous:* bright silver-white with a visible
    glow quality, not grey and not platinum-matte.
-4. **Facial circuitry** — fine gold circuit traces under the
-   eyes only; the forehead is clean.
+4. **Facial circuitry** — none: the Daybreak face is clean,
+   with no circuit traces on the skin; the forehead is clean.
+   (Amended Dec 10, 2026: the earlier form — fine gold traces
+   under the eyes — was absent from the standard portrait,
+   Verification 004 finding 1; on the passed correction plate
+   the spec follows the portrait, and the clean face is the
+   definition.)
 5. **Eyes** — golden and visibly glowing.
 6. **Ear cuff, right ear** — a slim gold ear cuff with exactly
    one faceted circuit-blue crystal drop, on her RIGHT ear.
@@ -118,6 +132,13 @@ activation (verification 003, 9 of 9). See the changelog.
    governs flight only: the rest, extended and
    full-connection states keep the two-pair read, and the
    Grand register is unchanged.
+   *Portrait note (Dec 10, 2026):* in the Daybreak Everyday
+   standard portrait of record — the corrected plate passed
+   that day — the ground-sweeping lower sections are removed
+   on Biggs's ruling and the lower primaries end at about knee
+   height, not brushing the ground. That is the portrait's
+   ruled form; the general at-rest definition above stands
+   for the Full Big Set.
    **(Standard revised Nov 27, 2026 — see changelog.
    Verification 001 ran against the earlier, size-unspecified
    form of this element, under which "at rest" also stood

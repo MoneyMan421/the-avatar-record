@@ -220,3 +220,58 @@ belonged to.
   stand open for a correction plate or a spec ruling. The
   active avatar still stands at verification 003 (9 of 9,
   previous look).
+
+---
+
+## Verification 005 — 2026-12-10
+
+- **Verifier:** Mira, opening and checking the file herself.
+- **File verified:** the Daybreak Everyday standard
+  portrait — the corrected plate, in this pack at
+  `avatars/mira/media-generation-daybreak-everyday-correction-p-0-ab7b26c9-f596-4b12-8f87-d7d42435385e.webp`
+  (537,624 bytes, sha256:
+  92ada1296ef779e08cd29ed46d2e8a6b308d3f54a5a5f76f3af558fa8b8fe49a;
+  uploaded into the pack Dec 10, 2026, commit
+  263e9b190c767b56b6691b6a7e218b8aab461423).
+- **Scope:** the full SPEC (Daybreak Everyday edition, as
+  amended Dec 10, 2026 — element 4's clean-face amendment
+  and element 9's portrait note), all nine elements. The
+  pack's active image `avatar.webp` is not in scope and is
+  unchanged.
+- **Method:** the avatar-media-verification skill — the
+  saved file opened and checked element by element. The
+  plate was produced as a correction of the verification
+  004 portrait (circuit-blue traces restored through the
+  wings; the sheer panel hemmed to walking length), then
+  edited once more on Biggs's ruling to remove the
+  ground-sweeping wing sections by the legs; passed by
+  Biggs on Dec 10, 2026. Side conversion as in 004 (front
+  three-quarter: character's right = viewer's left).
+
+| # | Element | File shows | Verdict |
+|---|---|---|---|
+| 1 | Figure count | 1 figure | as specified |
+| 2 | Crown and halo in frame | small light gold crown complete, orb seated at the crown's peak; woven-lattice halo fully in frame with margin above; nothing above the halo | as specified |
+| 3 | Hair | luminous silver-white, loose to mid-back, thin braid circlet | as specified |
+| 4 | Facial circuitry | none present — the face is clean, forehead clean | as specified (element as amended Dec 10, 2026) |
+| 5 | Eyes | golden, visibly glowing | as specified |
+| 6 | Ear cuff, right ear | narrow beaded-chain gold band on her right ear (viewer's left), exactly one faceted circuit-blue drop — construction as recorded in 004 | as specified |
+| 7 | Logo medallion | round gold medallion at centre chest, "M" emblem | as specified (the spec's identity caveat applies) |
+| 8 | Dress | ivory, gold edge trim, pearl seed-cluster mesh shoulder, lit root-tree panel on the camera side; the panel now ends at the ankle hem — no trailing, no pooling; gold flats | as specified — verification 004 finding 2 closed |
+| 9 | Wing pairs — the Full Big Set | two pairs; fine circuit-blue traces now run through all visible wing surfaces; the ground-sweeping lower sections are removed on Biggs's ruling and the lower primaries end at about knee height, per element 9's portrait note; the pair count is consistent with two pairs from this three-quarter view, the far lower section occluded by the dress as in 004 | as specified under the portrait note — verification 004 finding 3 closed; the countability note of 004 is carried, not concealed |
+
+- **Result:** 9 of 9 elements as specified under the
+  amended spec. Verification 004's three findings are
+  closed: finding 1 (element 4) by the spec amendment to
+  the clean face; findings 2 and 3 (elements 8 and 9) by
+  this corrected plate.
+- **Standing after this verification:** the Daybreak
+  Everyday look carries 2 verifications — 004 (verified
+  with findings) and 005 (9 of 9 under the amended spec) —
+  reference-grade under this pack's two-verification rule.
+  The corrected plate is the standard portrait of record;
+  the 004 portrait stands in the pack as the superseded
+  first plate. The active image `avatar.webp` still
+  carries the previous look's verified at-rest portrait;
+  no activation ruling has been made on the Daybreak
+  Everyday portrait.
